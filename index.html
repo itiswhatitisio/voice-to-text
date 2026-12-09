@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Voice to Text – a Chrome extension for dictation</title>
+<meta name="description" content="A Chrome extension that turns speech and audio into text, built by one person who writes a lot.">
+<style>
+  :root { --bg:#fff; --fg:#1f2328; --muted:#59636e; --link:#0969da; --border:#d1d9e0; --code:#f6f8fa; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0d1117; --fg:#e6edf3; --muted:#9198a1; --link:#4493f8; --border:#3d444d; --code:#151b23; }
+  }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:40px 20px 60px; }
+  h1 { font-size:2em; margin:0 0 8px; padding-bottom:.3em; border-bottom:1px solid var(--border); }
+  h2 { font-size:1.5em; margin:32px 0 12px; padding-bottom:.3em; border-bottom:1px solid var(--border); }
+  p, ul, ol { margin:0 0 16px; }
+  a { color:var(--link); text-decoration:none; } a:hover { text-decoration:underline; }
+  img { max-width:100%; height:auto; border:1px solid var(--border); border-radius:6px; }
+  .btn { display:inline-block; background:#1f883d; color:#fff; font-weight:600; padding:8px 18px; border-radius:6px; border:1px solid rgba(31,35,40,.15); }
+  .btn:hover { background:#1a7f37; text-decoration:none; }
+  .shot { text-align:center; margin:24px 0; }
+  .shot img { width:100%; max-width:520px; border:0; }
+  .links { color:var(--muted); }
+  footer { margin-top:40px; padding-top:16px; border-top:1px solid var(--border); color:var(--muted); font-size:.875em; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Voice to Text</h1>
+<p>A Chrome extension that turns speech and audio into text. I built it for my own work.</p>
+<p class="links">
+  <a href="https://chromewebstore.google.com/detail/voice-to-text-speech-to-t/elajeappnnlkfmffkincmhkmomnjgjpj">Chrome Web Store</a> ·
+  <a href="https://voicetotext.pro">Website</a> ·
+  <a href="https://voicetotext.pro/privacy/">Privacy</a> ·
+  <a href="https://app.youform.com/forms/vdhcf6tc">Support</a>
+</p>
+
+<p><a class="btn" href="https://chromewebstore.google.com/detail/voice-to-text-speech-to-t/elajeappnnlkfmffkincmhkmomnjgjpj">Add to Chrome</a></p>
+
+<div class="shot"><img src="panel.png" alt="The Voice to Text side panel"></div>
+
+<h2>My story</h2>
+<p>I write a lot, and I talk to customers a lot, so a good part of my day is turning what I say into text.</p>
+<p>I didn't like the existing tools, which had a lot of bloat, and common AI tools weren't always an option for my work. So I built a simple one for myself and published it.</p>
+
+<h2>Two years later</h2>
+<p>It's still running and I keep improving it. It has more than 4,000 users now, and I'm grateful to each of them.</p>
+
+<h2>Where I think this goes</h2>
+<p>I think voice dictation will become a common way to write, and that Chrome will probably build it in at some point, as it did with QR codes. There used to be a lot of extensions for that too.</p>
+<p>Until then, this is my tool.</p>
+
+<h2>What it does</h2>
+<ul>
+  <li>Two modes: a raw recorder for literal transcripts, and an AI mode that cleans up the text</li>
+  <li>Whisper AI transcription of live speech and audio files</li>
+  <li>50+ languages, plus translation</li>
+  <li>Edit, copy or download the result in the extension</li>
+  <li>Light and dark themes</li>
+</ul>
+
+<h2>Install</h2>
+<ol>
+  <li>Open the <a href="https://chromewebstore.google.com/detail/voice-to-text-speech-to-t/elajeappnnlkfmffkincmhkmomnjgjpj">Chrome Web Store listing</a>.</li>
+  <li>Click <b>Add to Chrome</b>.</li>
+  <li>Pin it, click the icon, pick a mode and a language, and start talking.</li>
+</ol>
+
+<h2>Feedback and privacy</h2>
+<p>Bugs or ideas? Use the <a href="https://app.youform.com/forms/vdhcf6tc">support form</a>. A review on the store is appreciated. For how audio and transcripts are handled, see the <a href="https://voicetotext.pro/privacy/">privacy policy</a>.</p>
+
+<footer>
+  Transcription depends on audio quality, accents and background noise, so check anything important.
+  Chrome and the Chrome Web Store are trademarks of Google LLC; this project is not affiliated with Google.
+</footer>
+
+</main>
+</body>
+</html>
