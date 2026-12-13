@@ -1,18 +1,29 @@
-# Voice to Text
+# Voice to Text: Chrome extension to transcribe speech and audio to text
 
-A Chrome extension that turns speech and audio into text. I built it for my own work.
+A Chrome extension that turns speech and audio files into text. Record your voice or upload a file in the side panel, get the transcript, then edit and copy it. I built it for my own work.
 
 [Chrome Web Store](https://chromewebstore.google.com/detail/voice-to-text-speech-to-t/elajeappnnlkfmffkincmhkmomnjgjpj) · [Website](https://voicetotext.pro) · [Privacy](https://voicetotext.pro/privacy/) · [Support](https://app.youform.com/forms/vdhcf6tc)
 
 <p align="center">
   <a href="https://chromewebstore.google.com/detail/voice-to-text-speech-to-t/elajeappnnlkfmffkincmhkmomnjgjpj">
-    <img src="add-to-chrome.svg" alt="Add to Chrome" width="220">
+    <img src="add-to-chrome.svg" alt="Add the Voice to Text extension to Chrome" width="220">
   </a>
 </p>
 
 <p align="center">
-  <img src="panel.png" alt="The Voice to Text side panel" width="520">
+  <img src="panel.png" alt="The Voice to Text Chrome extension side panel showing a transcript" width="520">
 </p>
+
+## What it does
+
+- **Speech to text:** record from your microphone in the side panel, up to 10 minutes per clip
+- **Audio to text:** upload a file of up to 200 MB (MP3, WAV, M4A, MP4, FLAC or OGG) and get a transcript
+- **Whisper AI transcription** in 110+ languages, plus translation into another language
+- **Two modes:** a raw recorder for literal transcripts, and an AI mode that cleans up and formats the text
+- **Edit, copy or download** the result in the extension
+- Light and dark themes
+
+It is a transcription tool: the text appears in the side panel for you to copy. It does not type into other websites.
 
 ## My story
 
@@ -30,19 +41,49 @@ I think voice dictation will become a common way to write, and that Chrome will 
 
 Until then, this is my tool.
 
-## What it does
-
-- Two modes: a raw recorder for literal transcripts, and an AI mode that cleans up the text
-- Whisper AI transcription of live speech and audio files
-- 50+ languages, plus translation
-- Edit, copy or download the result in the extension
-- Light and dark themes
-
 ## Install
 
-1. Open the [Chrome Web Store listing](https://chromewebstore.google.com/detail/voice-to-text-speech-to-t/elajeappnnlkfmffkincmhkmomnjgjpj).
-2. Click **Add to Chrome**.
-3. Pin it, click the icon, pick a mode and a language, and start talking.
+1. Open the [Voice to Text listing on the Chrome Web Store](https://chromewebstore.google.com/detail/voice-to-text-speech-to-t/elajeappnnlkfmffkincmhkmomnjgjpj).
+2. Click **Add to Chrome**. It works in Chrome on desktop.
+3. Pin it, click the icon, pick a mode and a language, and start talking or upload a file.
+
+## Common questions
+
+**How long can a recording be?**
+Up to 10 minutes per clip when you record in the side panel. For longer audio, record it elsewhere and upload the file (up to 200 MB).
+
+**Which files can I transcribe?**
+MP3, WAV, M4A, MP4, FLAC and OGG. That covers most voice memos and voice notes, including ones saved from a phone or a messaging app.
+
+**Does it type into the page I'm on?**
+No. The transcript stays in the side panel, where you can edit it and copy it wherever you need.
+
+**Do I need an account?**
+No account is needed to start.
+
+## In your language
+
+The extension transcribes 110+ languages, and the store listing is translated:
+
+- Português: [Transcrever áudio em texto](https://chromewebstore.google.com/detail/elajeappnnlkfmffkincmhkmomnjgjpj?hl=pt-BR)
+- Español: [Transcribir audio a texto](https://chromewebstore.google.com/detail/elajeappnnlkfmffkincmhkmomnjgjpj?hl=es)
+- Français: [Transcription audio en texte](https://chromewebstore.google.com/detail/elajeappnnlkfmffkincmhkmomnjgjpj?hl=fr)
+- Deutsch: [Audio transkribieren](https://chromewebstore.google.com/detail/elajeappnnlkfmffkincmhkmomnjgjpj?hl=de)
+- Italiano: [Trascrizione audio](https://chromewebstore.google.com/detail/elajeappnnlkfmffkincmhkmomnjgjpj?hl=it)
+- Bahasa Indonesia: [Transkrip audio ke teks](https://chromewebstore.google.com/detail/elajeappnnlkfmffkincmhkmomnjgjpj?hl=id)
+- Русский: [Транскрибация аудио в текст](https://chromewebstore.google.com/detail/elajeappnnlkfmffkincmhkmomnjgjpj?hl=ru)
+- 日本語: [音声文字起こし](https://chromewebstore.google.com/detail/elajeappnnlkfmffkincmhkmomnjgjpj?hl=ja)
+- 한국어: [음성 텍스트 변환](https://chromewebstore.google.com/detail/elajeappnnlkfmffkincmhkmomnjgjpj?hl=ko)
+- 繁體中文: [音檔轉文字](https://chromewebstore.google.com/detail/elajeappnnlkfmffkincmhkmomnjgjpj?hl=zh-TW)
+
+## Guides
+
+- [Transcribe WhatsApp voice notes](https://voicetotext.pro/transcribe-whatsapp-voice-notes/)
+- [Transcribe voice memos](https://voicetotext.pro/transcribe-voice-memos/)
+- [MP4 to text](https://voicetotext.pro/mp4-to-text/)
+- [M4A to text](https://voicetotext.pro/m4a-to-text/)
+- [OGG to text](https://voicetotext.pro/ogg-to-text/)
+- Speech to text by language: [Spanish](https://voicetotext.pro/speech-to-text/spanish/), [French](https://voicetotext.pro/speech-to-text/french/), [German](https://voicetotext.pro/speech-to-text/german/), [Portuguese](https://voicetotext.pro/speech-to-text/portuguese/), [Hindi](https://voicetotext.pro/speech-to-text/hindi/), [Japanese](https://voicetotext.pro/speech-to-text/japanese/), [Korean](https://voicetotext.pro/speech-to-text/korean/)
 
 ## Feedback and privacy
 
